@@ -2,15 +2,15 @@ import type { LeetCodeStats, GitHubStats } from '../types'
 
 // Automated daily update from LeetCode GraphQL API
 export const leetcodeStats: LeetCodeStats = {
-  "total": 286,
+  "total": 287,
   "easy": 175,
-  "medium": 86,
+  "medium": 87,
   "hard": 25,
   "contestRating": 1458,
   "globalRanking": 527500,
   "contestsAttended": 5,
   "topPercentage": 59.4,
-  "activeDays": 228,
+  "activeDays": 230,
   "maxStreak": 106,
   "badges": 3,
   "badgeNames": [
@@ -18,7 +18,7 @@ export const leetcodeStats: LeetCodeStats = {
     "100 Days Badge 2026",
     "50 Days Badge 2026"
   ],
-  "javaSolved": 273,
+  "javaSolved": 274,
   "topTopics": [
     {
       "tag": "Array",
@@ -26,7 +26,7 @@ export const leetcodeStats: LeetCodeStats = {
     },
     {
       "tag": "String",
-      "solved": 117
+      "solved": 118
     },
     {
       "tag": "Math",
