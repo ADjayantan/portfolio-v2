@@ -57,7 +57,7 @@ export const leetcodeStats: LeetCodeStats = {
 
 // Automated daily update from GitHub REST API
 export const githubStats: GitHubStats = {
-  "repos": 32,
+  "repos": 31,
   "followers": 3,
   "stars": 1,
   "forks": 0
